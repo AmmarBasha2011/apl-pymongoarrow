@@ -3,7 +3,7 @@
  "package": "pymongoarrow",
  "version": "1.0.0",
  "title": "مكتبة pymongoarrow للغة APL",
- "description": "مكتبة pymongoarrow للغة APL. كلمات عربية للغة APL تلف حزمة pymongoarrow.",
+ "description": "تحويل بيانات MongoDB إلى جداول بأسماء عربية: NumPy وpandas وArrow.",
  "entry": "pymongoarrow_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
